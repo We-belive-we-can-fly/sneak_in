@@ -1,0 +1,23 @@
+# Godot 4+ specific
+.godot/
+
+# Import generated files
+.import/
+
+# Exported builds
+export/
+exports/
+
+# Mono / C# (if not using C# you can ignore safely)
+.mono/
+data_*/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# User-specific files
+*.translation
